@@ -13,7 +13,17 @@
 | ماك M1 / M2 / M3 / M4 (Apple Silicon) | [**AS-Hasr-mac.zip**](https://github.com/ahmedsartist-ux/AS-Hasr/releases/latest/download/AS-Hasr-mac.zip) |
 | ويندوز 10 / 11 — 64 بت | [**AS-Hasr-windows.zip**](https://github.com/ahmedsartist-ux/AS-Hasr/releases/latest/download/AS-Hasr-windows.zip) |
 
-الإصدار الحالي: **1.0.0** — macOS 13 أو أحدث، وويندوز 10 / 11. اللينكات دي دايمًا بتجيب أحدث نسخة.
+الإصدار الحالي: **2.0.0** — macOS 13 أو أحدث، وويندوز 10 / 11. اللينكات دي دايمًا بتجيب أحدث نسخة.
+
+## الباقات
+
+| الباقة | عروض الأسعار في الشهر |
+|---|---|
+| أساسي | 30 |
+| مكاتب | 100 |
+| شركات | من غير حد |
+
+الأسعار وطرق الدفع في [صفحة البرنامج على المتجر](https://ahmedsartist-ux.github.io/#/app/as-hasr). عدد العروض الباقية بيظهر في الصفحة الرئيسية جوه البرنامج، ومنها تكبّر الباقة.
 
 💡 **الأسهل:** ثبّته من [**AS Store**](https://ahmedsartist-ux.github.io): بيختار النسخة المناسبة لجهازك ويحدّث برامجك لوحده.
 
