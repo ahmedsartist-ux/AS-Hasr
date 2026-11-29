@@ -11,7 +11,7 @@
 | جهازك | الملف |
 |---|---|
 | ماك M1 / M2 / M3 / M4 (Apple Silicon) | [**AS-Hasr-mac.zip**](https://github.com/ahmedsartist-ux/AS-Hasr/releases/latest/download/AS-Hasr-mac.zip) |
-| ويندوز 10 / 11 (64-bit) | [**AS-Hasr-windows.zip**](https://github.com/ahmedsartist-ux/AS-Hasr/releases/latest/download/AS-Hasr-windows.zip) |
+| ويندوز 10 / 11 — 64 بت | [**AS-Hasr-windows.zip**](https://github.com/ahmedsartist-ux/AS-Hasr/releases/latest/download/AS-Hasr-windows.zip) |
 
 الإصدار الحالي: **1.0.0** — macOS 13 أو أحدث، وويندوز 10 / 11. اللينكات دي دايمًا بتجيب أحدث نسخة.
 
